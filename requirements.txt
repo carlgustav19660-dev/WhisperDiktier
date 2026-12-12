@@ -1,0 +1,11 @@
+# Versionen, die Python 3.14 (Windows) unterstuetzen.
+# Untergrenzen, damit pip die passende 3.14-Variante waehlt.
+PySide6>=6.10
+faster-whisper>=1.1.0
+ctranslate2>=4.7.2
+sounddevice>=0.5.1
+numpy>=2.1
+pynput>=1.7.7
+pyperclip>=1.9.0
+pyinstaller>=6.11
+huggingface-hub>=0.26

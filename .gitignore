@@ -1,0 +1,15 @@
+# Build-Ausgaben und Umgebung
+.venv/
+venv/
+build/
+dist/
+installer/
+__pycache__/
+*.pyc
+*.spec.bak
+# lokale Sicherungen / Modelle
+_backup_*/
+models/
+*.rar
+*.zip
+docs/screenshots/log.txt
